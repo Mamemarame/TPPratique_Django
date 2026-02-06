@@ -1,0 +1,19 @@
+{% extends "monapp/base.html" %}
+
+{% block title %}Contact{% endblock %}
+
+{% block content %}
+    <h1>Nous contacter</h1>
+    <p>Email : MMN@monprojet.com </p>
+
+    <form method="post">
+        {% csrf_token %}
+        <label>Nom :</label><br>
+        <input type="text" name="nom" placeholder="Votre nom"><br><br>
+
+        <label>Message :</label><br>
+        <textarea name="message" placeholder="Votre message"></textarea><br><br>
+
+        <button type="submit">Envoyer</button>
+    </form>
+{% endblock %}
